@@ -1,0 +1,4 @@
+{
+    "colorscheme": "geany",
+    "statusformatl": "$(filename) $(modified)($(line),$(col)) | ft:$(opt:filetype) | µlsp:$(mlsp.status)"
+}

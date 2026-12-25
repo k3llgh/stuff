@@ -1,0 +1,33 @@
+# Inherit all UI elements (statusline, menus, cursor, borders) from Catppuccin Mocha
+inherits = "catppuccin_mocha"
+
+# Default text color (white / Catppuccin Mocha Text)
+"variable" = "text"
+"variable.other.member" = "text"
+"parameter" = "text"
+"type" = "text"
+"constructor" = "text"
+"namespace" = "text"
+"constant" = "text"
+"string" = "text"
+"number" = "text"
+"operator" = "text"
+"punctuation" = "text"
+"function" = "text"
+
+# syntax highlighting rules
+#
+# Color 1: Builtin functions & language primitives (Catppuccin Mocha Blue)
+"function.builtin" = "blue"
+"variable.builtin" = "blue"
+"type.builtin" = "blue"
+"constant.builtin" = "blue"
+
+# Color 2: Keywords & control flow (Catppuccin Mocha Mauve)
+"keyword" = "mauve"
+"comment" = { fg = "overlay0", modifiers = ["italic"] }
+
+
+# alacritty opacity config
+"ui.background" = {}
+"ui.background.separator" = {}

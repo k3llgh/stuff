@@ -1,0 +1,7 @@
+{
+    "Alt-/": "lua:comment.comment",
+    "CtrlUnderscore": "lua:comment.comment",
+    "Alt-h": "command:lsp hover",
+    "Alt-d": "command:lsp goto-definition",
+    "Alt-f": "command:lsp format"
+}
